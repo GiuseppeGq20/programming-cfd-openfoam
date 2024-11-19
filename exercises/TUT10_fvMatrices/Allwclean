@@ -1,0 +1,13 @@
+#!/bin/bash
+
+cd matrixNorms/
+    echo "Cleaning matrixNorms ..."
+    wclean
+    rm ${FOAM_USER_LIBBIN}/libmatrixNorms.so
+cd ..
+
+cd normTest/
+    echo "cleaning normTest..."
+    wclean
+    rm ${FOAM_USER_APPBIN}/normTest
+cd ..

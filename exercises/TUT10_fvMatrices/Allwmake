@@ -1,0 +1,11 @@
+#!/bin/bash
+
+cd matrixNorms/
+    echo "Compiling libmatrixNorms ..."
+    wmake
+cd ..
+
+cd normTest/
+    echo "Compiling normTest ..."
+    wmake
+cd ..

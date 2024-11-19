@@ -1,0 +1,3 @@
+scanFunctions.C
+
+LIB = $(FOAM_USER_LIBBIN)/libscanFunctions

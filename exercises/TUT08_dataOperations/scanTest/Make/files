@@ -1,0 +1,3 @@
+scanTest.C
+
+EXE = ./scanTest

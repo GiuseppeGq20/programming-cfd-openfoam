@@ -1,0 +1,11 @@
+#!/bin/bash
+
+cd scanFunctions/
+    echo "Compiling libscanFunction..."
+    wmake
+cd ..
+
+cd scanTest/
+    echo "Compiling scanTest..."
+    wmake
+cd ..

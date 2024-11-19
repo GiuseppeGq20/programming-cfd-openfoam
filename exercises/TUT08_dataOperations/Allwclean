@@ -1,0 +1,13 @@
+#!/bin/bash
+
+cd scanFunctions/
+    echo "Cleaning libscanFunction ..."
+    wclean
+    rm ${FOAM_USER_LIBBIN}/libscanFunction.so
+cd ..
+
+cd scanTest/
+    echo "cleaning scanTest..."
+    wclean
+    rm scanTest
+cd ..

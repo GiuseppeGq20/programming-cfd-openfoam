@@ -1,0 +1,9 @@
+EXE_INC = \
+    -I$(LIB_SRC)/OpenFoam/lnInclude \
+    -I../scanFunctions \
+    -I.
+
+EXE_LIBS = \
+    -lOpenFOAM \
+    -lscanFunctions \
+    -L$(FOAM_USER_LIBBIN)
