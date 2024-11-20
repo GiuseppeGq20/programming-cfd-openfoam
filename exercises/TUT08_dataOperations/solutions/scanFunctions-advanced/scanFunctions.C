@@ -19,7 +19,7 @@ namespace Foam
     }
 
 SCAN_FUNCTION(exclusiveSum, +);
-SCAN_FUNCTION(exclusiveDiff, -);
+SCAN_FUNCTION(exclusiveSub, -);
 
 }
 

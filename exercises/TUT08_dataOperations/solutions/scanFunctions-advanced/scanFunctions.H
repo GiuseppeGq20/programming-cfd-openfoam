@@ -7,6 +7,6 @@ template<class Type>
 tmp<Field<Type>> exclusiveSum(const List<Type>& lst);
 
 template<class Type>
-tmp<Field<Type>> exclusiveDiff(const List<Type>& lst);
+tmp<Field<Type>> exclusiveSub(const List<Type>& lst);
 
 }
