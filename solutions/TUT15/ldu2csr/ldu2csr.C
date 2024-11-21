@@ -55,7 +55,7 @@ int main(int argc, char *argv[])
 
     // Perform y = A * x with the CSR data structure
     y = 0.;
-    pCSREqn.Amul(y, x);
+    pCSREqn.Amul(y, x, pEqn.boundaryCoeffs().component(0), p.boundaryField().scalarInterfaces(), 0);
     Info << "CSR Amul: " << gSumMag(y) << nl;
 
     return 0;

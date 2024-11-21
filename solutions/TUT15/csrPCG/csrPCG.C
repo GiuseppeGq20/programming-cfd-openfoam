@@ -69,11 +69,11 @@ Foam::solverPerformance Foam::csrPCG::scalarSolve
     solveScalar pAp;
 
     // convert the LDU matrix into a CSR matrix
-    csrMatrix csrA(matrix_);
+    csrMatrix csrMat(matrix_);
 
     // --- Calculate A * psi_0
-    csrA.Amul(Apsi, psi);
     // matrix_.Amul(Apsi, psi, interfaceBouCoeffs_, interfaces_, cmpt);
+    csrMat.Amul(Apsi, psi, interfaceBouCoeffs_, interfaces_, cmpt);
 
     // --- Calculate initial residual field
     // r_0 = b - A * psi_0
@@ -120,7 +120,7 @@ Foam::solverPerformance Foam::csrPCG::scalarSolve
 
         // --- Compute A * p_k
         // matrix_.Amul(Ap, p, interfaceBouCoeffs_, interfaces_, cmpt);
-     	csrA.Amul(Ap, p);
+     	csrMat.Amul(Ap, p, interfaceBouCoeffs_, interfaces_, cmpt);
 
 	// --- Compute p_k^T * A * p_k
         pAp = gSumProd(p, Ap, matrix().mesh().comm());

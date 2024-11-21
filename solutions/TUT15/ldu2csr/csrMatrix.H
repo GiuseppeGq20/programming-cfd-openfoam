@@ -9,7 +9,7 @@ namespace Foam
 {
 
 // Forward Declarations
-class fvMesh;
+// class fvMesh;
 
 /*---------------------------------------------------------------------------*\
                            Class csrMatrix Declaration
@@ -28,17 +28,14 @@ private:
     //- row indeces
     std::unique_ptr<scalarField> rowIndPtr_;
 
-    const lduMesh& mesh; 	
+    //- lduMatrix
+    const lduMatrix& matrix_; 	
 
     // Member Functions
 
     // Operations
-        void convert
-	(
-	    const scalarField& diag, 
-	    const scalarField& upper, 
-	    const scalarField& lower
-	); 
+        //- Convert the matrix from ldu to csr 
+        void convert(); 
 
 public:
     // Static Data
@@ -60,7 +57,14 @@ public:
 
     // Operations
         //- Matrix multiplication
-        void Amul(scalarField& y, const scalarField& x) const;
+        void Amul
+	(
+	    scalarField& Apsi, 
+            const scalarField& psi, 
+            const FieldField<Field, scalar>& interfaceBouCoeffs,
+            const lduInterfaceFieldPtrsList& interfaces,
+            const direction cmpt
+	) const;
 };
 
 // * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
