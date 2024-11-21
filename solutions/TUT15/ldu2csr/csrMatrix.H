@@ -9,7 +9,6 @@ namespace Foam
 {
 
 // Forward Declarations
-// class fvMesh;
 
 /*---------------------------------------------------------------------------*\
                            Class csrMatrix Declaration
