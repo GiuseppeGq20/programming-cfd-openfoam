@@ -5,7 +5,7 @@ using namespace Foam;
 
 
 template <class Type1 , class Type2 >
-void saxpy
+void axpy
 (
     Field <typename typeOfSum <Type1 , Type2 >:: type > &result ,
     const Type1 alpha ,
@@ -32,7 +32,7 @@ void saxpy
 
 template <class Type1 , class Type2 >
 tmp <Field <typename typeOfSum <Type1 , Type2 >:: type >>
-saxpy
+axpy
 (
 const Type1 alpha ,
 const UList <Type1 > &f1 ,
@@ -40,7 +40,7 @@ const UList <Type2 > &f2
 )
 {
     auto tres = tmp<Field <typename typeOfSum <Type1 , Type2 >:: type >>::New(f1.size());
-    saxpy(tres.ref(),alpha,f1,f2);
+    axpy(tres.ref(),alpha,f1,f2);
     return tres;
 }
 
@@ -55,7 +55,7 @@ int main(){
     scalarField r1 = alpha*f1 + f2;
     Info<<r1<<endl;
 
-    auto r2 = saxpy(alpha,f1,f2);
+    auto r2 = axpy(alpha,f1,f2);
     Info <<r2<<endl;
 
 }
