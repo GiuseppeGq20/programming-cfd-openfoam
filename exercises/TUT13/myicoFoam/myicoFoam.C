@@ -72,8 +72,8 @@ int main(int argc, char *argv[])
 {
     argList::addNote
     (
-        "Transient solver for incompressible, laminar flow"
-        " of Newtonian fluids."
+        "Add the PISO loop to our custom version of icoFoam.\n"
+        "Momentum predictor step is already present."
     );
 
     #include "postProcess.H"

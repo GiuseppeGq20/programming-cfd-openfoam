@@ -46,6 +46,11 @@ Foam::solverPerformance Foam::myPCG::scalarSolve
     const direction cmpt
 ) const
 {
+    // TODO
+    // Implement the PCG (preconditioned conjugate gradient method) 
+    // algorithm as described here: 
+    // https://en.wikipedia.org/wiki/Conjugate_gradient_method
+
     // --- Setup class containing solver performance data
     solverPerformance solverPerf
     (
