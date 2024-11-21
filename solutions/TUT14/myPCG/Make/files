@@ -1,0 +1,3 @@
+myPCG.C
+
+LIB = $(FOAM_MODULE_LIBBIN)/libmyPCG
