@@ -1,3 +1,0 @@
-loopTest.C
-
-EXE = $(FOAM_USER_APPBIN)/loopTest
