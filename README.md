@@ -2,11 +2,9 @@
 
 
 ## Description
-collection of tutorials and hands-on for the course: "Programming CFD in OpenFOAM®"
+Collection of tutorials and hands-on for the course: "Programming CFD in OpenFOAM®"
 
 ## Usage
-Ensure you have a working installation of OpenFOAM® on your sytem.
-
 Pull the repo:
 ```
 git clone git@gitlab.hpc.cineca.it:training/programming-cfd-in-openfoam.git
@@ -31,7 +29,7 @@ module load intel-oneapi-compilers/2023.2.1
 Start exercising.
 
 ## Authors and acknowledgment
-- Simone Bná
+- Simone Bnà
 - Francesco Bottau
 - Tommaso Zanelli
 - Ettore Fadiga
