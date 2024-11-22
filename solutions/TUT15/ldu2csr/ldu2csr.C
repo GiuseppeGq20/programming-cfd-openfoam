@@ -7,7 +7,9 @@ int main(int argc, char *argv[])
 {
     argList::addNote
     (
-        "Convert a FV Laplacian matrix from orderedLDU format to CSR"
+        "Convert the FV Laplace matrix from orderedLDU format to CSR format;\n"
+	"Compare the sumMag of the result of the SpMVM kernel using a random vector\n"
+	"and the matrix in both formats."
     );
 
     #include "setRootCase.H"

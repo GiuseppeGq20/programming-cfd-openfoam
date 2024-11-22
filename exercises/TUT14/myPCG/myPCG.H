@@ -1,6 +1,5 @@
-
-#ifndef myPCG_H
-#define myPCG_H
+#ifndef Foam_myPCG_H
+#define Foam_myPCG_H
 
 #include "lduMatrix.H"
 

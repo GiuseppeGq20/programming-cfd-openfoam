@@ -77,9 +77,9 @@ void Foam::csrMatrix::Amul
 {
     const label nCells = psi.size();
 	
-    scalarField& value = *valuePtr_;
-    scalarField& colInd = *colIndPtr_;
-    scalarField& rowInd = *rowIndPtr_;
+    const scalarField& value = *valuePtr_;
+    const scalarField& colInd = *colIndPtr_;
+    const scalarField& rowInd = *rowIndPtr_;
 
     const label startRequest = UPstream::nRequests();
 
