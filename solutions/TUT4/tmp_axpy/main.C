@@ -52,7 +52,7 @@ int main(){
     scalarField f1(N,10.0);
     scalarField f2(N,10.0);
 
-    scalarField r1 = alpha*f1 + f2;
+    auto r1 = alpha*f1 + f2;
     Info<<r1<<endl;
 
     auto r2 = axpy(alpha,f1,f2);
