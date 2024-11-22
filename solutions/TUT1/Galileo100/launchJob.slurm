@@ -1,0 +1,1 @@
+../../../exercises/TUT1/solutions/Galileo100/launchJob.slurm
