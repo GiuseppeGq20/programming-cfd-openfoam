@@ -40,8 +40,9 @@ public:
 
     void resize(const int n);
 
-    //member operators
+    //memeber operators
     inline void operator= (const T& value);
+
     inline void operator= (const array<T>& arr);
 
 };
@@ -70,9 +71,10 @@ template<typename T>
 array<T>::array(const array<T>& arr)
 : uarray<T>(nullptr,arr.size())
 {
+    std::cout<<"my copy constructor"<<std::endl;
     this->v_ = new T[this->n_];
 
-    std::copy(arr.begin(),arr.end(),this->begin());
+    std::copy(arr.cbegin(),arr.cend(),this->begin());
 }
 
 template<typename T>
@@ -150,15 +152,23 @@ void array<T>::resize(const int n)
 template<typename T>
 inline void array<T>::operator=(const T& value)
 {
-    //code here
+    fill(value);
 }
 
 template<typename T>
 inline void array<T>::operator=(const array<T>& arr)
 {
-    //code here
-}
+    std::cout<<"my copy operator"<<std::endl;
+    if (this == &arr)
+    {
+        return; // self-assignemnet is a no-op
+    }
 
+    clear();
+    this->n_ = arr.size();
+    do_alloc();
+    std::copy(arr.cbegin(),arr.cend(),this->v_); 
+}
 
 } //end namespace minifoam
 
