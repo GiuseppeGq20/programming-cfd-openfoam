@@ -1,27 +1,33 @@
 #include "argList.H"
 #include "scanFunctions.H"
+#include "Random.H"
 
+using namespace Foam;
 
 int main(int argc, char *argv[])
 {
-    Foam::argList::addNote
+    argList::addNote
     (
         "Test FOAM code"
     );
 
-    Foam::List<Foam::scalar> lstOrig(9, Foam::Zero);
+    List<scalar> lstOrig(10, Zero);
+
+    // Initialize x field with random number between 0. and 1.
+    Random::uniformGeneratorOp<scalar> gen(-1., 1.);
+
     forAll(lstOrig, i)
     {
-        lstOrig[i] = i*1.5+(-1.0)*1;
+        lstOrig[i] = gen();
     }
 
-    Foam::Info << "Original list = " << lstOrig << Foam::nl;
+    Info << "Original list = " << lstOrig << nl;
 
-    Foam::Info << "Sum of original list = " << Foam::sum(lstOrig) << Foam::nl;
+    Info << "Sum of original list = " << sum(lstOrig) << nl;
     
-    Foam::Info << Foam::nl << "Scanned(+) list = " << Foam::exclusiveSum<Foam::scalar>(lstOrig).ref() << Foam::nl;
+    Info << nl << "Scanned(+) list = " << exclusiveSum<scalar>(lstOrig).ref() << nl;
 
-    //If ADVANCED // Foam::Info << Foam::nl << "Scanned(-) list = " << Foam::exclusiveDiff<Foam::scalar>(lstOrig).ref() << Foam::nl;
+    //If ADVANCED // Info << nl << "Scanned(-) list = " << exclusiveSub<scalar>(lstOrig).ref() << nl;
 
     return 0;
 }

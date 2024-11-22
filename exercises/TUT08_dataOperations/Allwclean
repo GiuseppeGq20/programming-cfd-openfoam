@@ -3,7 +3,7 @@
 cd scanFunctions/
     echo "Cleaning libscanFunction ..."
     wclean
-    rm ${FOAM_USER_LIBBIN}/libscanFunction.so
+    rm ${FOAM_USER_LIBBIN}/libscanFunctions.so
 cd ..
 
 cd scanTest/

@@ -14,9 +14,9 @@ int main(int argc, char *argv[])
     #include "createTime.H"
     #include "createMesh.H"
 
-    #include "genericEq.H" //Initializes a fvScalarMatrix pEqn
+    #include "genericMatrix.H" //Initializes a fvScalarMatrix pEqn
 
-    Info << "testMatrix Frobenius norm is = " << frobeniusNorm(testMatrix) << nl;
+    Info << "testMatrix Frobenius norm is = " << frobeniusNorm(testMatrix) << nl <<endl;
 
     return 0;
 }

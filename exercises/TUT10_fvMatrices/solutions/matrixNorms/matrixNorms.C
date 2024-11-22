@@ -11,11 +11,14 @@ scalar frobeniusNorm(const lduMatrix& Amat)
 
     if(!Amat.diagonal())
     {
-        norm += sumMag(sqr(Amat.upper()));
-
         if(!Amat.symmetric())
         {
+            norm += sumMag(sqr(Amat.upper()));
             norm += sumMag(sqr(Amat.lower()));
+        }
+        else
+        {
+            norm += sumMag(sqr(Amat.upper()))*2;
         }
     }
 

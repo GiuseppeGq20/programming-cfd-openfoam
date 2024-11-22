@@ -30,7 +30,7 @@ SCAN_FUNCTION(exclusiveSub, -);
         const Foam::List<Type>&               \
     );                                        \
     template Foam::tmp<Foam::Field<Type>>     \
-    Foam::exclusiveDiff<Type>                 \
+    Foam::exclusiveSub<Type>                  \
     (                                         \
         const Foam::List<Type>&               \
     )                                 
