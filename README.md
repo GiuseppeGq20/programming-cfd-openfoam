@@ -11,7 +11,24 @@ Pull the repo:
 ```
 git clone git@gitlab.hpc.cineca.it:training/programming-cfd-in-openfoam.git
 ```
-start exercising.
+
+Load the modules:
+
+**Leonardo**:
+```
+module load profile/global
+module load openfoam+/2406--intel-oneapi-mpi--2021.10.0--oneapi--2023.2.0 
+module load intel-oneapi-compilers/2023.2.1
+```
+
+**G100**:
+```
+module load profile/global
+module load openfoam+/v2406
+module load intel-oneapi-compilers/2023.2.1
+```
+
+Start exercising.
 
 ## Authors and acknowledgment
 - Simone Bná
