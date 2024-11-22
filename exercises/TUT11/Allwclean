@@ -1,0 +1,14 @@
+#!/bin/bash
+
+cd myicoFoam/
+    echo "Cleaning myicoFoam ..."
+    wclean
+    rm -rf ${FOAM_USER_APPBIN}/myicoFoam
+cd ..
+
+if [[ -d solutions ]]; then :
+    cd solutions/myicoFoam
+        wclean
+    cd ../..
+fi
+

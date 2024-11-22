@@ -1,0 +1,7 @@
+#!/bin/bash
+
+cd myicoFoam/
+    echo "Compiling myicoFoam..."
+    wmake $@
+cd ..
+
