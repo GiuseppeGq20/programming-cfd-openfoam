@@ -1,0 +1,3 @@
+helloFoam.C
+
+EXE = ./helloFoam
