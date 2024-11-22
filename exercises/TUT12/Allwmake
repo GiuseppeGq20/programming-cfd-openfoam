@@ -1,0 +1,12 @@
+#!/bin/bash
+
+cd cellLoopGaussGrad/
+    echo "Compiling libcellLoopGaussGrad..."
+    wmake $@
+cd ..
+
+cd gradTest/
+    echo "Compiling gradTest..."
+    wmake $@
+cd ..
+

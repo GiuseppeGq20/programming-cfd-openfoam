@@ -1,0 +1,20 @@
+#!/bin/bash
+
+cd cellLoopGaussGrad/
+    echo "Cleaning cellLoopGaussGrad ..."
+    wclean
+    rm -rf ${FOAM_USER_LIBBIN}/libcellLoopGaussGrad.so
+cd ..
+
+if [[ -d solutions ]]; then :
+    cd solutions/cellLoopGaussGrad
+        wclean
+    cd ../..
+fi
+
+cd gradTest/
+    echo "cleaning gradTest..."
+    wclean
+    rm -rf ${FOAM_USER_APPBIN}/gradTest
+cd ..
+

@@ -31,13 +31,14 @@ License
 
 // * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
 
-
+#include "gradientFunctions.H"
+#include "checkEquality.H"
 
 int main(int argc, char *argv[])
 {
     argList::addNote
     (
-        "This checks wheter the custom implemented gradient returns the same result as OpenFOAM."
+        "This program checks wheter the custom implemented gradient returns the same result as OpenFOAM."
     );
 
     #include "setRootCaseLists.H"
@@ -47,13 +48,16 @@ int main(int argc, char *argv[])
     #include "createFields.H"
 
     // * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
-    fv::gaussGrad<scalar> OFGaussGrad(mesh);
-    fv::cellLoopGaussGrad<scalar> myGaussGrad(mesh);
 
-    auto OFGradp = OFGaussGrad.calcGrad(p, "OFGradp");
-    Info << sumMag(OFGradp().primitiveField()) << "\n" << endl;
-    auto myGradp = myGaussGrad.calcGrad(p, "myGradp");
-    Info << sumMag(myGradp().primitiveField()) << "\n" << endl;
+    Info << "Computing gradient looping over faces\n" << endl;
+    tmp<volVectorField> OFGradp(fvc::OFGrad(p));
+    // Info << OFGradp().primitiveField() << "\n" << endl;
+
+    Info << "Computing gradient looping over cells\n" << endl;
+    tmp<volVectorField> myGradp(fvc::myGrad(p));
+    // Info << myGradp().primitiveField() << "\n" << endl;
+
+    Info << "Equality check: " << trueFalse[checkEquality(OFGradp, myGradp)] << endl << endl;
 
     Info<< "End\n" << endl;
 

@@ -28,9 +28,14 @@ License
 
 #include "fvMesh.H"
 #include "cellLoopGaussGrad.H"
+#ifdef NoRepository
+    #include "cellLoopGaussGrad.C"
+#endif
 
 // * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
 
+// This is a macro containing all explicit instantiations for the class.
+// It also adds the scheme to the runtime selection table.
 makeFvGradScheme(cellLoopGaussGrad)
 
 // ************************************************************************* //

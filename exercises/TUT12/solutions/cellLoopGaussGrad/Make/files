@@ -1,4 +1,1 @@
-cellLoopGaussGrads.C
-
-LIB = $(FOAM_USER_LIBBIN)/libcellLoopGaussGrad
-
+../../../cellLoopGaussGrad/Make/files

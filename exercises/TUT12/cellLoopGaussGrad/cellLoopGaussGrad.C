@@ -69,22 +69,21 @@ Foam::fv::cellLoopGaussGrad<Type>::gradf
             fvPatchFieldBase::extrapolatedCalculatedType()
         )
     );
+
     GradFieldType& gGrad = tgGrad.ref();
 
     const labelUList& owner = mesh.owner();
-    const labelUList& neighbour = mesh.neighbour();
+    // const labelUList& neighbour = mesh.neighbour();
     const vectorField& Sf = mesh.Sf();
-    const labelList& losort = mesh.lduAddr().losortAddr();
-    const labelList& ownerStart = mesh.lduAddr().ownerStartAddr();
-    const labelList& losortStart = mesh.lduAddr().losortStartAddr();
+
+    /* ADD LIST REFERENCES THAT MAY BE NEEDED */
 
     Field<GradType>& igGrad = gGrad;
     const Field<Type>& issf = ssf;
 
     /* IMPLEMENT YOUR CELL LOOP GRADIENT HERE */
 
-
-
+    // Add gradient contribution from boundary faces
     forAll(mesh.boundary(), patchi)
     {
         const labelUList& pFaceCells =
@@ -172,5 +171,4 @@ void Foam::fv::cellLoopGaussGrad<Type>::correctBoundaryConditions
 
 
 // ************************************************************************* //
-
 

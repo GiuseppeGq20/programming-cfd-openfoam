@@ -69,11 +69,15 @@ Foam::fv::cellLoopGaussGrad<Type>::gradf
             fvPatchFieldBase::extrapolatedCalculatedType()
         )
     );
+
     GradFieldType& gGrad = tgGrad.ref();
 
     const labelUList& owner = mesh.owner();
-    const labelUList& neighbour = mesh.neighbour();
+    // const labelUList& neighbour = mesh.neighbour();
     const vectorField& Sf = mesh.Sf();
+
+    /* ADD LIST REFERENCES THAT MAY BE NEEDED */
+
     const labelList& losort = mesh.lduAddr().losortAddr();
     const labelList& ownerStart = mesh.lduAddr().ownerStartAddr();
     const labelList& losortStart = mesh.lduAddr().losortStartAddr();
@@ -82,21 +86,26 @@ Foam::fv::cellLoopGaussGrad<Type>::gradf
     const Field<Type>& issf = ssf;
 
     /* IMPLEMENT YOUR CELL LOOP GRADIENT HERE */
+
     forAll(igGrad, celli)
     {
-        for(label facei=ownerStart[celli]; facei<ownerStart[celli+1]; ++facei)
+        // Loop over all faces celli is the owner of
+        for(label facei=ownerStart[celli]; facei<ownerStart[celli + 1]; ++facei)
         {
             const GradType Sfssf = Sf[facei]*issf[facei];
             igGrad[celli] += Sfssf;
         }
-        for(label loIdx=losortStart[celli]; loIdx<losortStart[celli+1]; ++loIdx)
+
+        // Loop over all faces celli is the neighbour of
+        for(label loIdx=losortStart[celli]; loIdx<losortStart[celli + 1]; ++loIdx)
         {
             const label facei = losort[loIdx];
             const GradType Sfssf = Sf[facei]*issf[facei];
             igGrad[celli] -= Sfssf;
-        }    
+        }
     }
 
+    // Add gradient contribution from boundary faces
     forAll(mesh.boundary(), patchi)
     {
         const labelUList& pFaceCells =
@@ -184,5 +193,4 @@ void Foam::fv::cellLoopGaussGrad<Type>::correctBoundaryConditions
 
 
 // ************************************************************************* //
-
 
