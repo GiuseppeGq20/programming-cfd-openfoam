@@ -62,7 +62,7 @@ public:
 
     // Constructors
 
-        //- Construct from components, copy initial field content
+        //- Construct from fvMesh const reference
 	    //TODO: constructor
 
     //- Destructor
@@ -71,7 +71,7 @@ public:
 
     // Member Functions
 
-        //- Dummy field modifier
+        //- Dummy velocity writer
         void writeU() const;
 };
 

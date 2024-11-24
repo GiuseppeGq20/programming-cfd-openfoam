@@ -25,14 +25,6 @@ License
     You should have received a copy of the GNU General Public License
     along with OpenFOAM.  If not, see <http://www.gnu.org/licenses/>.
 
-Class
-    Foam::regFieldModifier
-
-Description
-
-SourceFiles
-    regFieldModifier.C
-
 \*---------------------------------------------------------------------------*/
 
 #ifndef Foam_sumRegFieldModifier_H
@@ -48,7 +40,7 @@ namespace Foam
 {
 
 /*---------------------------------------------------------------------------*\
-                      Class regFieldModifier Declaration
+                      Class sumRegFieldModifier Declaration
 \*---------------------------------------------------------------------------*/
 
 template<class Type>
@@ -59,7 +51,6 @@ public:
     TypeName("sumRegFieldModifier");
     // Constructors
 
-        //- Construct from components, copy initial field content
         sumRegFieldModifier
         (
             const Time& time
@@ -71,7 +62,6 @@ public:
 
     // Member Functions
 
-        //- Calculate and return arithmetic average
         virtual void changeValues(word regFieldName) const;
 };
 

@@ -60,7 +60,7 @@ public:
 
     // Constructors
 
-        //- Construct from components, copy initial field content
+        //- Construct from const Time reference
 		//TODO: constructor
 
     //- Destructor
@@ -69,7 +69,7 @@ public:
 
     // Member Functions
 
-        //- Calculate and return arithmetic average
+        //- Change Field values by summing the index of each element to each element.
         void changeValues(word regFieldName) const;
 };
 

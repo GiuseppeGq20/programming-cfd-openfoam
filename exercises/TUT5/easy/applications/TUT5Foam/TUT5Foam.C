@@ -25,10 +25,10 @@ License
     along with OpenFOAM.  If not, see <http://www.gnu.org/licenses/>.
 
 Application
-    handsOn1Foam
+    TUT5Foam
 
 Description
-    OpenFOAM programming course Hands-on 1
+    OpenFOAM programming course TUT5
 
 \*---------------------------------------------------------------------------*/
 
