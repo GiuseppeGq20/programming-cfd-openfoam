@@ -1,0 +1,6 @@
+regField/regField.C
+regFieldModifier/regFieldModifier.C
+regFieldModifier/sumRegFieldModifier/sumRegFieldModifier.C
+regFieldModifier/subtractRegFieldModifier/subtractRegFieldModifier.C
+
+LIB = $(FOAM_USER_LIBBIN)/libModule7

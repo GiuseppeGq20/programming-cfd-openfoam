@@ -1,0 +1,3 @@
+geometricFieldWriter/geometricFieldWriter.C
+
+LIB = $(FOAM_USER_LIBBIN)/libTUT6
