@@ -7,7 +7,7 @@ Collection of tutorials and hands-on for the course: "Programming CFD in OpenFOA
 ## Usage
 Pull the repo:
 ```
-git clone git@gitlab.hpc.cineca.it:training/programming-cfd-in-openfoam.git
+git clone https://gitlab.hpc.cineca.it/training/programming-cfd-openfoam.git
 ```
 
 Load the modules:
