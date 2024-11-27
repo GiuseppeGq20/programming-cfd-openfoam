@@ -29,11 +29,11 @@ module load intel-oneapi-compilers/2023.2.1
 Start exercising.
 
 ## Authors and acknowledgment
-- Simone Bnà
-- Francesco Bottau
-- Tommaso Zanelli
-- Ettore Fadiga
-- Giuseppe Giaquinto
+- Simone Bna s.bn@cineca.it
+- Francesco Bottau f.bottau@cineca.it
+- Ettore Fadiga e.fadiga@cineca.it
+- Giuseppe Giaquinto g.giaquinto@cineca.it
+- Tommaso Zanelli t.zanelli@cineca.it
 
 ## Disclaimer
 This offering is not approved or endorsed by OpenCFD® Limited, the producer of the OpenFOAM® software and owner of the OPENFOAM® and OpenCFD® trade marks
