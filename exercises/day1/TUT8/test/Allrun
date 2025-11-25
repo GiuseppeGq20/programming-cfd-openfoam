@@ -1,0 +1,31 @@
+#!/bin/bash
+
+# Run Simulation
+echo "Running blockMesh"
+blockMesh
+
+echo "Running TUT8Foam"
+TUT8Foam
+
+# Extract Profiles
+if [ -d "10" ]; then
+    echo "Extracting profiles from time 10"
+
+    # Extract U 
+    sed -n '/inlet/,/}/p' 10/U | \
+    sed -n '/value/,/;/p' | \
+    sed -n '/(/,/)/p' | \
+    sed '1d;$d' | \
+    tr -d '()' > U_profile.dat
+
+    # Extract T
+    sed -n '/inlet/,/}/p' 10/T | \
+    sed -n '/value/,/;/p' | \
+    sed -n '/(/,/)/p' | \
+    sed '1d;$d' > T_profile.dat
+
+    echo "Done"
+else
+    echo "Error: Directory '10' not found."
+fi
+
