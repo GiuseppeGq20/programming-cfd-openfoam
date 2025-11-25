@@ -1,0 +1,3 @@
+parabolicFixedValue/parabolicFixedValueFvPatchFields.C
+
+LIB = $(FOAM_USER_LIBBIN)/libTUT8
