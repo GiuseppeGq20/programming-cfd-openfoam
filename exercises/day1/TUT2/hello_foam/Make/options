@@ -1,0 +1,6 @@
+/*your include directories list goes here*/
+EXE_INC = \
+
+
+/*your libraries list to link goes here*/
+EXE_LIBS = \

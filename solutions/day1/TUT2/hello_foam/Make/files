@@ -1,0 +1,5 @@
+/*your source file list goes here*/
+
+helloFoam.C
+
+EXE = helloFoam.out

@@ -1,0 +1,7 @@
+/*your include directories list goes here*/
+EXE_INC = \
+    -I$(LIB_SRC)/OpenFOAM/lnInclude
+
+/*your libraries list to link goes here*/
+EXE_LIBS = \
+    -lOpenFOAM
