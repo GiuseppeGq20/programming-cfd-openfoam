@@ -1,4 +1,0 @@
-regField/regField.C
-regFieldModifier/regFieldModifier.C
-
-LIB = $(FOAM_USER_LIBBIN)/libTUT5

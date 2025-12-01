@@ -1,3 +1,0 @@
-confusedFixedValue/confusedFixedValueFvPatchFields.C
-
-LIB = $(FOAM_USER_LIBBIN)/libTUT7
