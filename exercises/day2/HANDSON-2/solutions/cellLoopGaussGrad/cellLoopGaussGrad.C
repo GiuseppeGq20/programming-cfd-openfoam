@@ -72,7 +72,6 @@ Foam::fv::cellLoopGaussGrad<Type>::gradf
 
     GradFieldType& gGrad = tgGrad.ref();
 
-    const labelUList& owner = mesh.owner();
     // const labelUList& neighbour = mesh.neighbour();
     const vectorField& Sf = mesh.Sf();
 
@@ -104,6 +103,28 @@ Foam::fv::cellLoopGaussGrad<Type>::gradf
             igGrad[celli] -= Sfssf;
         }
     }
+
+    // or with cellList
+    // const labelUList& owner = mesh.owner();
+    // const cellList& clist = mesh.cells();
+    // const label nInternal = mesh.nInternalFaces();
+    // forAll(clist, celli)
+    // {
+    //     const labelList& cell = clist[celli];
+    //     forAll(cell,i)
+    //     {
+    //         const label facei = cell[i];
+    //         // add contribution of only internal faces
+    //         if (facei < nInternal)
+    //         {
+    //             // keep the sign consistent
+    //             GradType Sfssf = Sf[facei]*issf[facei];
+    //             Sfssf = (owner[facei] == celli) ? Sfssf : -Sfssf;
+
+    //             igGrad[celli] += Sfssf;
+    //         }
+    //     }
+    // }
 
     // Add gradient contribution from boundary faces
     forAll(mesh.boundary(), patchi)
