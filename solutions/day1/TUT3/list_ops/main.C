@@ -22,7 +22,7 @@ int main(){
     l1 = Zero;
 
     // print the list
-    
+
     Info << "l1:\n" << l1 << endl;
 
     // construct another scalarList with N elements all equals to 2 and print
@@ -57,7 +57,7 @@ int main(){
     l1=One; l2=One;
     if (l1.size() == l2.size())
     {
-        for(size_t i = 0; i<l1.size(); i++)
+        for(label i = 0; i<l1.size(); i++)
         {
             l3[i] = l1[i] + l2[i];
         }
@@ -68,7 +68,7 @@ int main(){
     }
 
     Info << "l3\n" << l3 << endl;
-    
+
     // assign the elements from i=0 to N/2 equal to 0 and copy the to another list
     l1=One;
     SubList(l1,N/2)=Zero;
