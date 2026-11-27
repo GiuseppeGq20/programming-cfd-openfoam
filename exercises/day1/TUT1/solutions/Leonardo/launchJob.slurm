@@ -14,6 +14,9 @@ module load profile/global
 module load openfoam+/2406--intel-oneapi-mpi--2021.10.0--oneapi--2023.2.0
 module load intel-oneapi-compilers/2023.2.1
 
+# COPY TUTORIAL CASE
+cp -r $FOAM_TUTORIALS/incompressible/icoFoam/cavity/cavity .
+
 # LAUNCH EXECUTABLES
 blockMesh
 icoFoam

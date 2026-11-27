@@ -13,6 +13,8 @@
 # SET ENVIRONMENT
 
 
+# COPY TUTORIAL CASE
+cp -r $FOAM_TUTORIALS/incompressible/icoFoam/cavity/cavity .
 
 # LAUNCH EXECUTABLES
 

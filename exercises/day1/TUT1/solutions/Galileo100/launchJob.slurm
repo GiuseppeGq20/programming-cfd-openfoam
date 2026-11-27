@@ -9,8 +9,13 @@
 #SBATCH --error=job-%j.out
 
 # SET ENVIRONMENT
-module load intel-oneapi-compilers/2023.2.1
+module load profile/eng
 module load openfoam+/v2406
+
+
+# COPY TUTORIAL CASE
+cp -r $FOAM_TUTORIALS/incompressible/icoFoam/cavity/cavity .
+
 
 # LAUNCH EXECUTABLES
 blockMesh
