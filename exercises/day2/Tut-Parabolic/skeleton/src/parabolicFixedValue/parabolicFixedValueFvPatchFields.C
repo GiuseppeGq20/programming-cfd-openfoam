@@ -1,6 +1,20 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     |
+    \\  /    A nd           | www.openfoam.com
+     \\/     M anipulation  |
+-------------------------------------------------------------------------------
+Description
+    Update and register the scalar and vector parabolic patch fields.
+
+\*---------------------------------------------------------------------------*/
+
 #include "parabolicFixedValueFvPatchFields.H"
 #include "volFields.H"
 #include "addToRunTimeSelectionTable.H"
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
 
 namespace Foam
 {
@@ -33,3 +47,6 @@ makePatchFieldType(scalar, parabolicFixedValue);
 makePatchFieldType(vector, parabolicFixedValue);
 
 } // End namespace Foam
+
+
+// ************************************************************************* //

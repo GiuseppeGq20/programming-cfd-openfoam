@@ -1,5 +1,19 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     |
+    \\  /    A nd           | www.openfoam.com
+     \\/     M anipulation  |
+-------------------------------------------------------------------------------
+Description
+    Construct, map and write the patch field and evaluate its scalar profile.
+
+\*---------------------------------------------------------------------------*/
+
 #include "parabolicFixedValueFvPatchField.H"
 #include "fvPatchFieldMapper.H"
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
 
 namespace Foam
 {
@@ -84,3 +98,6 @@ void parabolicFixedValueFvPatchField<Type>::write(Ostream& os) const
 }
 
 } // End namespace Foam
+
+
+// ************************************************************************* //

@@ -1,4 +1,21 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     |
+    \\  /    A nd           | www.openfoam.com
+     \\/     M anipulation  |
+-------------------------------------------------------------------------------
+Application
+    TutParabolicFoam
+
+Description
+    Advance the case clock, update the patch fields and write U, p and T.
+
+\*---------------------------------------------------------------------------*/
+
 #include "fvCFD.H"
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
 
 int main(int argc, char *argv[])
 {
@@ -22,3 +39,6 @@ int main(int argc, char *argv[])
     Info<< "End" << endl;
     return 0;
 }
+
+
+// ************************************************************************* //

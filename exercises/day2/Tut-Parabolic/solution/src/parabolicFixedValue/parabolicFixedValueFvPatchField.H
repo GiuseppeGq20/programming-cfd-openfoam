@@ -1,3 +1,18 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     |
+    \\  /    A nd           | www.openfoam.com
+     \\/     M anipulation  |
+-------------------------------------------------------------------------------
+Class
+    Foam::parabolicFixedValueFvPatchField
+
+Description
+    Fixed-value patch field for the parabolic inlet exercise.
+
+\*---------------------------------------------------------------------------*/
+
 #ifndef TutParabolic_parabolicFixedValueFvPatchField_H
 #define TutParabolic_parabolicFixedValueFvPatchField_H
 
@@ -76,3 +91,6 @@ void parabolicFixedValueFvPatchField<vector>::updateCoeffs();
 #endif
 
 #endif
+
+
+// ************************************************************************* //
